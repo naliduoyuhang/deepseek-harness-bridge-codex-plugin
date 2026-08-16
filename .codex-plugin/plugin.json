@@ -1,0 +1,23 @@
+{
+  "name": "deepseek-harness-bridge",
+  "version": "0.1.0",
+  "description": "A community Codex plugin that connects Codex with a local DeepSeek Harness coding agent.",
+  "author": {
+    "name": "naliduoyuhang"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "DeepSeek Harness Bridge for Codex",
+    "shortDescription": "Delegate local DeepSeek Harness tasks from Codex",
+    "longDescription": "A community plugin for sending bounded coding and workspace-audit tasks from Codex to a local DeepSeek Harness agent, following progress, cancelling a task, and bringing the result back for independent verification.",
+    "developerName": "naliduoyuhang",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "defaultPrompt": [
+      "Delegate this bounded coding task from Codex to local DeepSeek Harness and verify the result.",
+      "Ask local DeepSeek Harness to audit this workspace in read-only mode.",
+      "Show or cancel the current DeepSeek Harness task."
+    ]
+  },
+  "mcpServers": "./.mcp.json"
+}

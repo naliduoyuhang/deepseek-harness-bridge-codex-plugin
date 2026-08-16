@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "deepseek-harness": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/scripts/mcp-server.mjs"
+      ],
+      "env": {
+        "DEEPSEEK_HARNESS_REPO": "${DEEPSEEK_HARNESS_REPO}"
+      }
+    }
+  }
+}

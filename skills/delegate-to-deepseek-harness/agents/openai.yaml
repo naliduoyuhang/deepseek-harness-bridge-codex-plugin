@@ -1,0 +1,4 @@
+interface:
+  display_name: "Delegate to DeepSeek Harness"
+  short_description: "Run controlled coding tasks through local DeepSeek Harness"
+  default_prompt: "Delegate this task to DeepSeek Harness and verify its result."
